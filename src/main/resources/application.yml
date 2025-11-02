@@ -1,0 +1,5 @@
+logging:
+  level:
+    net:
+      engineer digest:
+        journalApp: DEBUG
